@@ -11,7 +11,18 @@
     <!-- Lenovo Stylus -->
     <string name="stylus_title">Stylus</string>
     <string name="stylus_switch_title">Force recognize stylus</string>
-    <string name="stylus_switch_summary">Enable this settings to assuming a compatible pen is connected</string>
+    <string name="stylus_switch_summary">Enable this setting to assume a compatible pen is connected</string>
+    <string name="auto_panel_direction_title">Rotation edge rejection</string>
+    <string name="auto_panel_direction_summary">Automatically update touchscreen panel orientation when rotating</string>
+
+    <!-- Palm Rejection -->
+    <string name="palm_rejection_category">Palm rejection</string>
+    <string name="palm_rejection_app_profiles_title">App profiles</string>
+    <string name="palm_rejection_app_profiles_summary">Choose touch filtering for each app</string>
+    <string name="palm_rejection_profile_default">Default</string>
+    <string name="palm_rejection_profile_pen">Pen · Enhanced palm rejection</string>
+    <string name="palm_rejection_profile_game">Game · Palm rejection off</string>
+    <string name="palm_rejection_no_apps">No apps available</string>
 
     <!-- Charging Control -->
     <string name="bypass_qs_tile">Bypass Charging</string>

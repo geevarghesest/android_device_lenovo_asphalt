@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     Copyright (C) 2024 Paranoid Android
-
+     SPDX-FileCopyrightText: The LineageOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
@@ -13,6 +12,11 @@
     <uses-sdk
         android:minSdkVersion="31"
         android:targetSdkVersion="31"/>
+
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+    <uses-permission android:name="android.permission.EXPAND_STATUS_BAR" />
+    <uses-permission android:name="android.permission.MONITOR_INPUT" />
+    <uses-permission android:name="android.permission.RESTRICT_DISPLAY_MODES" />
 
     <application
         android:label="@string/app_name"
@@ -33,7 +37,7 @@
         <activity
             android:name=".peripheral.StylusSettingsActivity"
             android:label="@string/stylus_title"
-            android:theme="@style/Theme.SubSettingsBase"
+            android:theme="@style/Theme.SubSettingsBase.Expressive"
             android:exported="true">
             <intent-filter>
                 <action android:name="com.android.settings.action.IA_SETTINGS" />
@@ -49,10 +53,17 @@
                 android:value="-253" />
         </activity>
 
+        <receiver
+            android:name=".peripheral.PenDetectionReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".peripheral.PenButtonReceiver"
+            android:exported="false" />
+
         <service
             android:name=".peripheral.PenUtilsService"
-            android:exported="true">
-        </service>
+            android:exported="false" />
 
         <service
             android:name=".battery.BypassChargingTileService"
